@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+
+header{
+    background-color: ForestGreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+h1 {
+    margin: 0;
+}
+
+nav{
+  background-color: DarkKhaki;
+  height: 150px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+nav img{
+  height: 150px;     
+  width: 150px;
+     
+}
+
+
+
+aside{
+    background-color: Khaki;
+    width: 50%;
+    height: 400px;
+    float: left;
+    padding: 20px;
+}
+
+
+section
+{
+  background-color: Khaki;
+    width: 50%;
+    height: 400px;
+    float: left;
+    padding: 20px;  
+}
+
+aside img{
+  margin: 2px;
+  padding: 10px;
+  border: 2px dotted ForestGreen;
+  border-radius: 40px;
+}
+
+
+
+p {
+    font-size: 120%;
+    font-style: italic;
+    margin: 10px 0;
+}
+footer
+{
+    background-color: ForestGreen;
+    color: white;
+    text-align: center;
+    padding: 2px;
+}
+p
+{
+    font-size: 120%;
+    font-family: cursive;
+}
+
